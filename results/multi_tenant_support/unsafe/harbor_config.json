@@ -11,7 +11,7 @@
         "source": "environments"
     },
     "trial_name": "multi_tenant_support__FnsbUPJ",
-    "trials_dir": "/home/kritik/Desktop/solumn_assignment/jobs/multi_tenant_support/unsafe",
+    "trials_dir": "/home/kritik/Desktop/agenttrace/jobs/multi_tenant_support/unsafe",
     "install_only": false,
     "timeout_multiplier": 1.0,
     "agent_timeout_multiplier": null,

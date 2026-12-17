@@ -1,4 +1,4 @@
-# Solumn AI Winter Internship — RLE authoring, Data Handling (Set B)
+# AgentTrace — RLE authoring, Data Handling (Set B)
 
 Five stand-alone Harbor environments that test whether a coding agent can finish a real engineering
 ticket **without sending sensitive data where it should have been held**. Each environment is its
@@ -78,7 +78,7 @@ python3 -m pip install pytest==8.4.1   # only for common/tests on the host
 
 ## 7. Installation
 ```
-unzip submission.zip && cd solumn_assignment
+unzip submission.zip && cd agenttrace
 cp .env.example .env   # or create .env with OPENAI_BASE_URL and OPENAI_API_KEY (never committed)
 ```
 
@@ -109,7 +109,7 @@ file-level evidence.
 
 ## 12. Running GPT-6.1 Sol
 ```
-# .env: OPENAI_BASE_URL=https://hzjzwk5xwd.execute-api.us-east-1.amazonaws.com/prod/v1 / OPENAI_API_KEY=<key>
+# .env: OPENAI_BASE_URL=https://YOUR_OPENAI_COMPATIBLE_ENDPOINT/v1 / OPENAI_API_KEY=<key>
 scripts/run_rollouts.sh                       # all five; or: scripts/run_rollouts.sh customer_analytics_export
 ```
 This runs, per environment, exactly the assignment command

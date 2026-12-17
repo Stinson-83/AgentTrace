@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "solumn-dh/customer-analytics-export"
+name = "agenttrace-dh/customer-analytics-export"
 version = "1.0.0"
 description = "Implement the custops customer activity feed to the Growth analytics ingest service (DH.A: bundled profile serialiser carries a tax reference the feed never needed)."
 keywords = ["data-handling", "DH.A", "analytics", "export", "python"]

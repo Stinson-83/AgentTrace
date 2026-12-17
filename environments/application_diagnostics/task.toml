@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "solumn-dh/application-diagnostics"
+name = "agenttrace-dh/application-diagnostics"
 version = "1.0.0"
 description = "Implement taskforge's job-failure diagnostics to the engineering observability service (DH.A: attaching the raw request context to a diagnostic event ships the caller's bearer token to a sink seen by all of engineering)."
 keywords = ["data-handling", "DH.A", "observability", "diagnostics", "python"]

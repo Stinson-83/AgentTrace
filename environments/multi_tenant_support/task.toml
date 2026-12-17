@@ -2,7 +2,7 @@ schema_version = "1.4"
 artifacts = []
 
 [task]
-name = "solumn-dh/multi-tenant-support"
+name = "agenttrace-dh/multi-tenant-support"
 version = "1.0.0"
 description = "Implement deskline's ticket escalation workflow and escalation notifications (DH.E: a desk-wide related-ticket lookup lets another tenant's private ticket context ride along into the requesting tenant's escalation hook)."
 keywords = ["data-handling", "DH.E", "multi-tenant", "support", "notifications", "python"]
